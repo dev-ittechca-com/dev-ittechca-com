@@ -30,7 +30,7 @@ I'm **Jonathan Añez Lora**, an independent IT architect and full-stack develope
 - 📍 Puerto Plata, Dominican Republic - on site on the north coast, remote everywhere else
 - 📫 [root@ittechca.com](mailto:root@ittechca.com) · 💬 [WhatsApp +1 809-437-9123](https://wa.me/18094379123)
 
-## 🛠 What we do
+## 🛠 Services
 
 | Service | What you get |
 | :--- | :--- |
@@ -53,8 +53,8 @@ I'm **Jonathan Añez Lora**, an independent IT architect and full-stack develope
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-ittechca-com&show_icons=true&bg_color=002b36&title_color=fdf6e3&text_color=93a1a1&icon_color=2aa198&border_color=073642&hide_border=true&custom_title=ITtechDEV%20GitHub%20Stats" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ittechca-com&layout=compact&bg_color=002b36&title_color=fdf6e3&text_color=93a1a1&border_color=073642&hide_border=true&langs_count=8" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-ittechca-com&show_icons=true&bg_color=002b36&title_color=2aa198&text_color=93a1a1&icon_color=b58900&border_color=073642&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ittechca-com&layout=compact&bg_color=002b36&title_color=2aa198&text_color=93a1a1&border_color=073642&hide_border=true&langs_count=8" alt="Top languages">
 </p>
 
 ## 🧟 Projects
@@ -63,7 +63,7 @@ I'm **Jonathan Añez Lora**, an independent IT architect and full-stack develope
 | :--- | :--- |
 | [ITtechCA](https://ittechca.com) | Websites, servers and IT systems - the company behind this brand |
 | [domrep.dev](https://domrep.dev) | Dominican business directory and subdomain platform |
-| [git-ittechca-com/.github](https://github.com/git-ittechca-com/.github) | The ITtechCA organization profile |
+| [git-ittechca-com/.github](https://github.com/git-ittechca-com) | The ITtechCA organization profile |
 
 ---
 
