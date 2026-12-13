@@ -42,7 +42,7 @@ I'm **Jonathan Añez Lora**, an independent IT architect and full-stack develope
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-ittechca-com&show_icons=true&bg_color=fdf6e3&title_color=073642&text_color=586e75&icon_color=2aa198&border_color=eee8d5&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-ittechca-com&show_icons=true&bg_color=fdf6e3&title_color=073642&text_color=586e75&icon_color=2aa198&border_color=eee8d5&hide_border=true&custom_title=ITtechDEV%20GitHub%20Stats" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ittechca-com&layout=compact&bg_color=fdf6e3&title_color=073642&text_color=586e75&border_color=eee8d5&hide_border=true&langs_count=8" alt="Top languages">
 </p>
 
@@ -52,7 +52,7 @@ I'm **Jonathan Añez Lora**, an independent IT architect and full-stack develope
 | :--- | :--- |
 | [ITtechCA](https://ittechca.com) | Websites, servers and IT systems - the company behind this brand |
 | [domrep.dev](https://domrep.dev) | Dominican business directory and subdomain platform |
-| [git-ittechca-com/.github](https://github.com/git-ittechca-com) | The ITtechCA organization profile |
+| [git-ittechca-com/.github](https://github.com/git-ittechca-com/.github) | The ITtechCA organization profile |
 
 ---
 
