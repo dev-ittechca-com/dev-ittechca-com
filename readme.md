@@ -1,45 +1,20 @@
-- 👋 Hi, I’m @dev-ittechca-com
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-############################
-dev-ittech
-https://github.com/dev-ittech
-https://github.com/dev-ittechca-com
-https://twitter.com/ittechca_com
-https://ittechca.com
-https://dev.ittechca.com
+# Hi, I'm ITtechCA 👋
 
-www.ittechca-com
-www.dev.ittechca.com
-www.ittechac-com
-www.dev.ittechac.com
+I build practical AI tooling - agent skills, MCP servers, and self-hosted platforms - and wire them into real workflows.
 
+**What I work on**
 
-![it-512-c](https://user-images.githubusercontent.com/117565373/207804021-6b4df986-5b88-4240-be69-5c3b780104ec.png)
+- 🧠 AI agents, skills & prompt tooling
+- 🔌 MCP (Model Context Protocol) servers & adapters
+- 🌐 WordPress, Hostinger & Cloudflare infrastructure
+- 🛠️ Automation, integrations & self-hosted apps
 
+**Find me**
 
+- Website: https://ittechca.com
+- Git: https://git.ittechca.com
+- GitHub: https://github.com/dev-ittechca-com
 
-countryName                     = Dominican Republic (DO)
-stateOrProvinceName             = Puerto Plata Sosua
-localityName                    = Pedro Clisante St 1
-0.organizationName              = dev_ittechca_com
-organizationalUnitName          = Info Tech Cert Auth
-commonName                      = www.ittechca.com
-emailAddress                    = root@ittechca.com
-############################
-# Optionally.
-dev-ittech
-https://github.com/dev-ittech
-https://github.com/dev-ittechca-com
-https://twitter.com/ittechca_com
-https://ittechca.com
-https://dev.ittechca.com
+**Toolbox**
 
-www.ittechca-com
-www.dev.ittechca.com
-www.ittechac-com
-www.dev.ittechac.com
-############################
-<!---dev-ittechca-com/dev-ittechca-com.\--->
+`AI agents` · `MCP` · `TypeScript` · `PHP` · `WordPress` · `Node.js` · `Cloudflare`
